@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Goal Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-mark">✦</div>
+        <span class="logo-text">My Goals</span>
+      </div>
+      <nav class="nav">
+        <button class="nav-item active" data-view="today">
+          <span class="nav-icon today-icon"></span>
+          Today
+        </button>
+        <div class="nav-section-label">GOALS</div>
+        <button class="nav-item" data-view="career">
+          <span class="nav-icon career-icon"></span>
+          Career
+        </button>
+        <button class="nav-item" data-view="relationship">
+          <span class="nav-icon relationship-icon"></span>
+          Relationship
+        </button>
+        <button class="nav-item" data-view="money">
+          <span class="nav-icon money-icon"></span>
+          Money
+        </button>
+      </nav>
+    </aside>
+    <main class="main" id="main"></main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
